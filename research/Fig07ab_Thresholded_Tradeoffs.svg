@@ -247,7 +247,7 @@ L 0 2.8
     <g id="ytick_5">
      <g id="line2d_10"/>
      <g id="text_11">
-      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="81.5608" y="151.602173" transform="rotate(-0 81.5608 151.602173)">Ours</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="81.5608" y="151.602173" transform="rotate(-0 81.5608 151.602173)">ours</text>
      </g>
     </g>
    </g>
@@ -412,7 +412,7 @@ L 492.318711 67.716
     <g id="ytick_10">
      <g id="line2d_28"/>
      <g id="text_27">
-      <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="334.076056" y="150.002431" transform="rotate(-0 334.076056 150.002431)">Ours</text>
+      <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="334.076056" y="150.002431" transform="rotate(-0 334.076056 150.002431)">ours</text>
      </g>
     </g>
    </g>

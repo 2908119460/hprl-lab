@@ -341,7 +341,7 @@ L 0 2
     <g id="ytick_3">
      <g id="line2d_35"/>
      <g id="text_7">
-      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="84.1384" y="131.181801" transform="rotate(-0 84.1384 131.181801)">Ours</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #435668" x="84.1384" y="131.181801" transform="rotate(-0 84.1384 131.181801)">ours</text>
      </g>
     </g>
    </g>
@@ -481,7 +481,7 @@ L 470.822841 29.376
      </g>
     </g>
     <g id="text_17">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23394a" x="408.513465" y="168.391" transform="rotate(-0 408.513465 168.391)">Share of Ours (%)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23394a" x="408.513465" y="168.391" transform="rotate(-0 408.513465 168.391)">Share of ours (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -528,7 +528,7 @@ L 500.0544 145.044
     <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23394a" x="319.527677" y="134.383233" transform="rotate(-0 319.527677 134.383233)">0.34M</text>
    </g>
    <g id="text_26">
-    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23394a" x="316.972531" y="23.376" transform="rotate(-0 316.972531 23.376)">(b) Ours parameter composition</text>
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23394a" x="316.972531" y="23.376" transform="rotate(-0 316.972531 23.376)">(b) ours parameter composition</text>
    </g>
   </g>
   <g id="text_27">
